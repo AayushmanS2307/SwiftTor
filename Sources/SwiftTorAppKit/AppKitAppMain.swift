@@ -277,7 +277,7 @@ final class AppKitMainWindowController: NSWindowController, NSToolbarDelegate, N
         splitVC.addSplitViewItem(sItem); splitVC.addSplitViewItem(lItem); splitVC.addSplitViewItem(dItem)
 
         let win = NSWindow(contentViewController: splitVC)
-        win.title = "SwiftTor (AppKit)"
+        win.title = "SwiftTor"
         win.setContentSize(NSSize(width: 1120, height: 680))
         win.minSize = NSSize(width: 760, height: 500)
         win.styleMask = [.titled, .closable, .miniaturizable, .resizable]
@@ -744,13 +744,13 @@ final class AppKitAppDelegate: NSObject, NSApplicationDelegate {
     private func setupMenu() {
         let menu = NSMenu()
         let appItem = NSMenuItem(); let appMenu = NSMenu()
-        appMenu.addItem(withTitle: "About SwiftTor AppKit", action: #selector(NSApplication.orderFrontStandardAboutPanel(_:)), keyEquivalent: "")
+        appMenu.addItem(withTitle: "About SwiftTor", action: #selector(NSApplication.orderFrontStandardAboutPanel(_:)), keyEquivalent: "")
         appMenu.addItem(.separator())
         appMenu.addItem(withTitle: "Settings…", action: #selector(showSettings(_:)), keyEquivalent: ",")
         appMenu.addItem(withTitle: "Check for Updates…", action: #selector(checkUpd(_:)), keyEquivalent: "")
         appMenu.addItem(.separator())
         appMenu.addItem(withTitle: "Hide SwiftTor", action: #selector(NSApplication.hide(_:)), keyEquivalent: "h")
-        appMenu.addItem(withTitle: "Quit SwiftTor AppKit", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
+        appMenu.addItem(withTitle: "Quit SwiftTor", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
         appItem.submenu = appMenu; menu.addItem(appItem)
 
         let fileItem = NSMenuItem(); let fileMenu = NSMenu(title: "File")

@@ -51,7 +51,7 @@ package_dmg() {
   mkdir -p "$(dirname "$dmg_path")"
   STAGE_DIR="$(mktemp -d "${TMPDIR:-/tmp}/swifttor-dmg.XXXXXX")"
 
-  ditto "$app_path" "$STAGE_DIR/$(basename "$app_path")"
+  ditto "$app_path" "$STAGE_DIR/SwiftTor.app"
   ln -s /Applications "$STAGE_DIR/Applications"
   rm -f "$dmg_path"
   hdiutil create -volname "$label" -srcfolder "$STAGE_DIR" -ov -format UDZO "$dmg_path"
@@ -60,11 +60,11 @@ package_dmg() {
 }
 
 if [ "$BUILD_15" -eq 1 ]; then
-  package_dmg "SwiftTor (macOS 15)" "$ROOT_DIR/build/macOS15/Release/SwiftTor-macOS15.app" "$ROOT_DIR/build/SwiftTor-macOS15.dmg"
+  package_dmg "SwiftTor" "$ROOT_DIR/build/macOS15/Release/SwiftTor-macOS15.app" "$ROOT_DIR/build/SwiftTor-macOS15.dmg"
 fi
 if [ "$BUILD_26" -eq 1 ]; then
-  package_dmg "SwiftTor (macOS 26)" "$ROOT_DIR/build/macOS26/Release/SwiftTor-macOS26.app" "$ROOT_DIR/build/SwiftTor-macOS26.dmg"
+  package_dmg "SwiftTor" "$ROOT_DIR/build/macOS26/Release/SwiftTor-macOS26.app" "$ROOT_DIR/build/SwiftTor-macOS26.dmg"
 fi
 if [ "$BUILD_APPKIT" -eq 1 ]; then
-  package_dmg "SwiftTor AppKit" "$ROOT_DIR/build/AppKit/Release/SwiftTor-AppKit.app" "$ROOT_DIR/build/SwiftTor-AppKit.dmg"
+  package_dmg "SwiftTor" "$ROOT_DIR/build/AppKit/Release/SwiftTor-AppKit.app" "$ROOT_DIR/build/SwiftTor-AppKit.dmg"
 fi

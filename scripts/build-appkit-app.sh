@@ -32,7 +32,7 @@ cat > "$CONTENTS/Info.plist" <<'PLIST'
     <key>CFBundleDevelopmentRegion</key>
     <string>en</string>
     <key>CFBundleDisplayName</key>
-    <string>SwiftTor AppKit</string>
+    <string>SwiftTor</string>
     <key>CFBundleExecutable</key>
     <string>SwiftTor-AppKit</string>
     <key>CFBundleIconFile</key>
@@ -42,7 +42,7 @@ cat > "$CONTENTS/Info.plist" <<'PLIST'
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>SwiftTor AppKit</string>
+    <string>SwiftTor</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
