@@ -86,6 +86,11 @@ docs/               Signing and extension setup guide
 - Always configure a strong Bearer Token before enabling LAN access (`0.0.0.0`) on the REST API, and prefer TLS (`.p12`) or a private mesh (e.g., Tailscale) outside localhost.
 - Prowlarr/Jackett, TorBox/Real-Debrid, `.7z`/`.rar` extraction, and Tor/I2P routing require your own API keys, Homebrew `7zz`/`unrar`, or local Tor/I2P daemon.
 
+## Contributors & Credits
+
+- **Primary Contributor (AI):** **Antigravity** (Google DeepMind) — architecture, pure Swift BitTorrent engine, SwiftUI & pure AppKit frontends, Themes & Contrast, Liquid Glass customization, security hardening, test suites, QA audits, and documentation.
+- **Creator & Maintainer:** **Aayushman Singh** ([@AayushmanS2307](https://github.com/AayushmanS2307)) — product direction, feature design, live testing, bug reports, and repository maintenance.
+
 ## License
 
 MIT License — see [LICENSE](LICENSE).
