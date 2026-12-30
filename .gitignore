@@ -1,0 +1,49 @@
+# SwiftPM & Xcode build artifacts
+.build/
+.swiftpm/
+build/
+DerivedData*/
+*.app
+*.dSYM
+*.dmg
+*.pkg
+*.ipa
+*.zip
+
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Xcode user state
+*.xcuserdata/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+
+# Signing & secrets
+*.p12
+*.pfx
+*.p8
+*.cer
+*.crt
+*.csr
+*.pem
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+
+# Editor & transient files
+*.log
+*.swp
+*~
+*.xcuserstate
+*.appex

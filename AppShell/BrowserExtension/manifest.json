@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "SwiftTor Link Bridge",
+  "version": "1.1.0",
+  "description": "Send magnet: and .torrent links straight to your local SwiftTor macOS app (HTTP or HTTPS/TLS).",
+  "permissions": ["contextMenus", "storage", "activeTab"],
+  "host_permissions": ["http://127.0.0.1/*", "https://127.0.0.1/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SwiftTor"
+  }
+}

@@ -1,0 +1,1362 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* SwiftTorMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* SwiftTorMain.swift */; };
+		A10000010000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000002 /* Assets.xcassets */; };
+		A10000010000000000000003 /* SwiftTorUI in Frameworks */ = {isa = PBXBuildFile; productRef = E10000010000000000000001 /* SwiftTorUI */; };
+		A10000010000000000000004 /* TorrentEngine in Frameworks */ = {isa = PBXBuildFile; productRef = E10000010000000000000002 /* TorrentEngine */; };
+		A10000010000000000000005 /* TorrentCore in Frameworks */ = {isa = PBXBuildFile; productRef = E10000010000000000000003 /* TorrentCore */; };
+
+		A20000010000000000000001 /* SwiftTorMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* SwiftTorMain.swift */; };
+		A20000010000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000002 /* Assets.xcassets */; };
+		A20000010000000000000003 /* SwiftTorUI in Frameworks */ = {isa = PBXBuildFile; productRef = E20000010000000000000001 /* SwiftTorUI */; };
+		A20000010000000000000004 /* TorrentEngine in Frameworks */ = {isa = PBXBuildFile; productRef = E20000010000000000000002 /* TorrentEngine */; };
+		A20000010000000000000005 /* TorrentCore in Frameworks */ = {isa = PBXBuildFile; productRef = E20000010000000000000003 /* TorrentCore */; };
+
+		A30000010000000000000001 /* SwiftTorFinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000010000000000000001 /* SwiftTorFinderSync.swift */; };
+		A30000010000000000000002 /* SwiftTorFinderSync-macOS15.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C30000010000000000000001 /* SwiftTorFinderSync-macOS15.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A40000010000000000000001 /* SwiftTorFinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000010000000000000001 /* SwiftTorFinderSync.swift */; };
+		A40000010000000000000002 /* SwiftTorFinderSync-macOS26.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C40000010000000000000001 /* SwiftTorFinderSync-macOS26.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A50000010000000000000001 /* TorrentQuickLookController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50000010000000000000001 /* TorrentQuickLookController.swift */; };
+		A50000010000000000000002 /* TorrentQuickLook-macOS15.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C50000010000000000000001 /* TorrentQuickLook-macOS15.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A50000010000000000000003 /* TorrentCore in Frameworks */ = {isa = PBXBuildFile; productRef = E50000010000000000000001 /* TorrentCore */; };
+		A60000010000000000000001 /* TorrentQuickLookController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50000010000000000000001 /* TorrentQuickLookController.swift */; };
+		A60000010000000000000002 /* TorrentQuickLook-macOS26.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C60000010000000000000001 /* TorrentQuickLook-macOS26.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A60000010000000000000003 /* TorrentCore in Frameworks */ = {isa = PBXBuildFile; productRef = E60000010000000000000001 /* TorrentCore */; };
+		A70000010000000000000001 /* TorrentShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B70000010000000000000001 /* TorrentShareViewController.swift */; };
+		A70000010000000000000002 /* TorrentShare-macOS15.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C70000010000000000000001 /* TorrentShare-macOS15.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A80000010000000000000001 /* TorrentShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B70000010000000000000001 /* TorrentShareViewController.swift */; };
+		A80000010000000000000002 /* TorrentShare-macOS26.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C80000010000000000000001 /* TorrentShare-macOS26.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A90000010000000000000001 /* SwiftTorWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = B90000010000000000000001 /* SwiftTorWidgets.swift */; };
+		A90000010000000000000002 /* SwiftTorWidgets-macOS15.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C90000010000000000000001 /* SwiftTorWidgets-macOS15.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA0000010000000000000001 /* SwiftTorWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = B90000010000000000000001 /* SwiftTorWidgets.swift */; };
+		AA0000010000000000000002 /* SwiftTorWidgets-macOS26.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CA0000010000000000000001 /* SwiftTorWidgets-macOS26.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		P10000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F30000010000000000000001;
+			remoteInfo = "SwiftTorFinderSync-macOS15";
+		};
+		P20000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F40000010000000000000001;
+			remoteInfo = "SwiftTorFinderSync-macOS26";
+		};
+		P50000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F50000010000000000000001;
+			remoteInfo = "TorrentQuickLook-macOS15";
+		};
+		P60000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F60000010000000000000001;
+			remoteInfo = "TorrentQuickLook-macOS26";
+		};
+		P70000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F70000010000000000000001;
+			remoteInfo = "TorrentShare-macOS15";
+		};
+		P80000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F80000010000000000000001;
+			remoteInfo = "TorrentShare-macOS26";
+		};
+		P90000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F90000010000000000000001;
+			remoteInfo = "SwiftTorWidgets-macOS15";
+		};
+		PA0000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA0000010000000000000001;
+			remoteInfo = "SwiftTorWidgets-macOS26";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D10000010000000000000004 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A30000010000000000000002 /* SwiftTorFinderSync-macOS15.appex in Embed Foundation Extensions */,
+				A50000010000000000000002 /* TorrentQuickLook-macOS15.appex in Embed Foundation Extensions */,
+				A70000010000000000000002 /* TorrentShare-macOS15.appex in Embed Foundation Extensions */,
+				A90000010000000000000002 /* SwiftTorWidgets-macOS15.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D20000010000000000000004 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A40000010000000000000002 /* SwiftTorFinderSync-macOS26.appex in Embed Foundation Extensions */,
+				A60000010000000000000002 /* TorrentQuickLook-macOS26.appex in Embed Foundation Extensions */,
+				A80000010000000000000002 /* TorrentShare-macOS26.appex in Embed Foundation Extensions */,
+				AA0000010000000000000002 /* SwiftTorWidgets-macOS26.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B10000010000000000000001 /* SwiftTorMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftTorMain.swift; sourceTree = "<group>"; };
+		B10000010000000000000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000010000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000010000000000000004 /* SwiftTor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SwiftTor.entitlements; sourceTree = "<group>"; };
+		C10000010000000000000001 /* SwiftTor-macOS15.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SwiftTor-macOS15.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20000010000000000000001 /* SwiftTor-macOS26.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SwiftTor-macOS26.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B30000010000000000000001 /* SwiftTorFinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftTorFinderSync.swift; sourceTree = "<group>"; };
+		B30000010000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B30000010000000000000003 /* SwiftTorFinderSync.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SwiftTorFinderSync.entitlements; sourceTree = "<group>"; };
+		C30000010000000000000001 /* SwiftTorFinderSync-macOS15.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SwiftTorFinderSync-macOS15.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C40000010000000000000001 /* SwiftTorFinderSync-macOS26.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SwiftTorFinderSync-macOS26.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B50000010000000000000001 /* TorrentQuickLookController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentQuickLookController.swift; sourceTree = "<group>"; };
+		B50000010000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B50000010000000000000003 /* QuickLookPreview.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QuickLookPreview.entitlements; sourceTree = "<group>"; };
+		C50000010000000000000001 /* TorrentQuickLook-macOS15.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "TorrentQuickLook-macOS15.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C60000010000000000000001 /* TorrentQuickLook-macOS26.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "TorrentQuickLook-macOS26.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B70000010000000000000001 /* TorrentShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentShareViewController.swift; sourceTree = "<group>"; };
+		B70000010000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B70000010000000000000003 /* ShareExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShareExtension.entitlements; sourceTree = "<group>"; };
+		C70000010000000000000001 /* TorrentShare-macOS15.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "TorrentShare-macOS15.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C80000010000000000000001 /* TorrentShare-macOS26.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "TorrentShare-macOS26.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B90000010000000000000001 /* SwiftTorWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftTorWidgets.swift; sourceTree = "<group>"; };
+		B90000010000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B90000010000000000000003 /* SwiftTorWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SwiftTorWidgets.entitlements; sourceTree = "<group>"; };
+		C90000010000000000000001 /* SwiftTorWidgets-macOS15.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SwiftTorWidgets-macOS15.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA0000010000000000000001 /* SwiftTorWidgets-macOS26.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SwiftTorWidgets-macOS26.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000003 /* SwiftTorUI in Frameworks */,
+				A10000010000000000000004 /* TorrentEngine in Frameworks */,
+				A10000010000000000000005 /* TorrentCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D20000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000010000000000000003 /* SwiftTorUI in Frameworks */,
+				A20000010000000000000004 /* TorrentEngine in Frameworks */,
+				A20000010000000000000005 /* TorrentCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D30000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D50000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50000010000000000000003 /* TorrentCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D60000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A60000010000000000000003 /* TorrentCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D80000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D90000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F00000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000002 /* SwiftTorApp */,
+				F00000010000000000000005 /* Extensions */,
+				F00000010000000000000003 /* Resources */,
+				F00000010000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F00000010000000000000005 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000006 /* FinderSync */,
+				F00000010000000000000015 /* QuickLookPreview */,
+				F00000010000000000000017 /* ShareExtension */,
+				F00000010000000000000019 /* SwiftTorWidgets */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		F00000010000000000000006 /* FinderSync */ = {
+			isa = PBXGroup;
+			children = (
+				B30000010000000000000001 /* SwiftTorFinderSync.swift */,
+				B30000010000000000000002 /* Info.plist */,
+				B30000010000000000000003 /* SwiftTorFinderSync.entitlements */,
+			);
+			path = FinderSync;
+			sourceTree = "<group>";
+		};
+		F00000010000000000000002 /* SwiftTorApp */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000001 /* SwiftTorMain.swift */,
+			);
+			path = SwiftTorApp;
+			sourceTree = "<group>";
+		};
+		F00000010000000000000003 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000002 /* Assets.xcassets */,
+				B10000010000000000000003 /* Info.plist */,
+				B10000010000000000000004 /* SwiftTor.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F00000010000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10000010000000000000001 /* SwiftTor-macOS15.app */,
+				C20000010000000000000001 /* SwiftTor-macOS26.app */,
+				C30000010000000000000001 /* SwiftTorFinderSync-macOS15.appex */,
+				C40000010000000000000001 /* SwiftTorFinderSync-macOS26.appex */,
+				C50000010000000000000001 /* TorrentQuickLook-macOS15.appex */,
+				C60000010000000000000001 /* TorrentQuickLook-macOS26.appex */,
+				C70000010000000000000001 /* TorrentShare-macOS15.appex */,
+				C80000010000000000000001 /* TorrentShare-macOS26.appex */,
+				C90000010000000000000001 /* SwiftTorWidgets-macOS15.appex */,
+				CA0000010000000000000001 /* SwiftTorWidgets-macOS26.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F00000010000000000000015 /* QuickLookPreview */ = {
+			isa = PBXGroup;
+			children = (
+				B50000010000000000000001 /* TorrentQuickLookController.swift */,
+				B50000010000000000000002 /* Info.plist */,
+				B50000010000000000000003 /* QuickLookPreview.entitlements */,
+			);
+			path = QuickLookPreview;
+			sourceTree = "<group>";
+		};
+		F00000010000000000000017 /* ShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				B70000010000000000000001 /* TorrentShareViewController.swift */,
+				B70000010000000000000002 /* Info.plist */,
+				B70000010000000000000003 /* ShareExtension.entitlements */,
+			);
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		F00000010000000000000019 /* SwiftTorWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				B90000010000000000000001 /* SwiftTorWidgets.swift */,
+				B90000010000000000000002 /* Info.plist */,
+				B90000010000000000000003 /* SwiftTorWidgets.entitlements */,
+			);
+			path = SwiftTorWidgets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10000010000000000000001 /* SwiftTor-macOS15 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G10000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTor-macOS15" */;
+			buildPhases = (
+				D10000010000000000000002 /* Sources */,
+				D10000010000000000000001 /* Frameworks */,
+				D10000010000000000000003 /* Resources */,
+				D10000010000000000000004 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				Q10000010000000000000001 /* PBXTargetDependency */,
+				Q50000010000000000000001 /* PBXTargetDependency */,
+				Q70000010000000000000001 /* PBXTargetDependency */,
+				Q90000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = "SwiftTor-macOS15";
+			packageProductDependencies = (
+				E10000010000000000000001 /* SwiftTorUI */,
+				E10000010000000000000002 /* TorrentEngine */,
+				E10000010000000000000003 /* TorrentCore */,
+			);
+			productName = "SwiftTor-macOS15";
+			productReference = C10000010000000000000001 /* SwiftTor-macOS15.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F20000010000000000000001 /* SwiftTor-macOS26 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G20000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTor-macOS26" */;
+			buildPhases = (
+				D20000010000000000000002 /* Sources */,
+				D20000010000000000000001 /* Frameworks */,
+				D20000010000000000000003 /* Resources */,
+				D20000010000000000000004 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				Q20000010000000000000001 /* PBXTargetDependency */,
+				Q60000010000000000000001 /* PBXTargetDependency */,
+				Q80000010000000000000001 /* PBXTargetDependency */,
+				QA0000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = "SwiftTor-macOS26";
+			packageProductDependencies = (
+				E20000010000000000000001 /* SwiftTorUI */,
+				E20000010000000000000002 /* TorrentEngine */,
+				E20000010000000000000003 /* TorrentCore */,
+			);
+			productName = "SwiftTor-macOS26";
+			productReference = C20000010000000000000001 /* SwiftTor-macOS26.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F30000010000000000000001 /* SwiftTorFinderSync-macOS15 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G30000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTorFinderSync-macOS15" */;
+			buildPhases = (
+				D30000010000000000000002 /* Sources */,
+				D30000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SwiftTorFinderSync-macOS15";
+			productName = "SwiftTorFinderSync-macOS15";
+			productReference = C30000010000000000000001 /* SwiftTorFinderSync-macOS15.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F40000010000000000000001 /* SwiftTorFinderSync-macOS26 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G40000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTorFinderSync-macOS26" */;
+			buildPhases = (
+				D40000010000000000000002 /* Sources */,
+				D40000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SwiftTorFinderSync-macOS26";
+			productName = "SwiftTorFinderSync-macOS26";
+			productReference = C40000010000000000000001 /* SwiftTorFinderSync-macOS26.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F50000010000000000000001 /* TorrentQuickLook-macOS15 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G50000010000000000000001 /* Build configuration list for PBXNativeTarget "TorrentQuickLook-macOS15" */;
+			buildPhases = (
+				D50000010000000000000002 /* Sources */,
+				D50000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TorrentQuickLook-macOS15";
+			packageProductDependencies = (
+				E50000010000000000000001 /* TorrentCore */,
+			);
+			productName = "TorrentQuickLook-macOS15";
+			productReference = C50000010000000000000001 /* TorrentQuickLook-macOS15.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F60000010000000000000001 /* TorrentQuickLook-macOS26 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G60000010000000000000001 /* Build configuration list for PBXNativeTarget "TorrentQuickLook-macOS26" */;
+			buildPhases = (
+				D60000010000000000000002 /* Sources */,
+				D60000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TorrentQuickLook-macOS26";
+			packageProductDependencies = (
+				E60000010000000000000001 /* TorrentCore */,
+			);
+			productName = "TorrentQuickLook-macOS26";
+			productReference = C60000010000000000000001 /* TorrentQuickLook-macOS26.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F70000010000000000000001 /* TorrentShare-macOS15 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G70000010000000000000001 /* Build configuration list for PBXNativeTarget "TorrentShare-macOS15" */;
+			buildPhases = (
+				D70000010000000000000002 /* Sources */,
+				D70000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TorrentShare-macOS15";
+			productName = "TorrentShare-macOS15";
+			productReference = C70000010000000000000001 /* TorrentShare-macOS15.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F80000010000000000000001 /* TorrentShare-macOS26 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G80000010000000000000001 /* Build configuration list for PBXNativeTarget "TorrentShare-macOS26" */;
+			buildPhases = (
+				D80000010000000000000002 /* Sources */,
+				D80000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TorrentShare-macOS26";
+			productName = "TorrentShare-macOS26";
+			productReference = C80000010000000000000001 /* TorrentShare-macOS26.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F90000010000000000000001 /* SwiftTorWidgets-macOS15 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G90000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTorWidgets-macOS15" */;
+			buildPhases = (
+				D90000010000000000000002 /* Sources */,
+				D90000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SwiftTorWidgets-macOS15";
+			productName = "SwiftTorWidgets-macOS15";
+			productReference = C90000010000000000000001 /* SwiftTorWidgets-macOS15.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FA0000010000000000000001 /* SwiftTorWidgets-macOS26 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = GA0000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTorWidgets-macOS26" */;
+			buildPhases = (
+				DA0000010000000000000002 /* Sources */,
+				DA0000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SwiftTorWidgets-macOS26";
+			productName = "SwiftTorWidgets-macOS26";
+			productReference = CA0000010000000000000001 /* SwiftTorWidgets-macOS26.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F00000010000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = G00000010000000000000001 /* Build configuration list for PBXProject "SwiftTor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F00000010000000000000001;
+			packageReferences = (
+				E00000010000000000000001 /* XCLocalSwiftPackageReference ".." */,
+			);
+			productRefGroup = F00000010000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F10000010000000000000001 /* SwiftTor-macOS15 */,
+				F20000010000000000000001 /* SwiftTor-macOS26 */,
+				F30000010000000000000001 /* SwiftTorFinderSync-macOS15 */,
+				F40000010000000000000001 /* SwiftTorFinderSync-macOS26 */,
+				F50000010000000000000001 /* TorrentQuickLook-macOS15 */,
+				F60000010000000000000001 /* TorrentQuickLook-macOS26 */,
+				F70000010000000000000001 /* TorrentShare-macOS15 */,
+				F80000010000000000000001 /* TorrentShare-macOS26 */,
+				F90000010000000000000001 /* SwiftTorWidgets-macOS15 */,
+				FA0000010000000000000001 /* SwiftTorWidgets-macOS26 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D10000010000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000002 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D20000010000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000010000000000000002 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D10000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* SwiftTorMain.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D20000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000010000000000000001 /* SwiftTorMain.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D30000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30000010000000000000001 /* SwiftTorFinderSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A40000010000000000000001 /* SwiftTorFinderSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D50000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50000010000000000000001 /* TorrentQuickLookController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D60000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A60000010000000000000001 /* TorrentQuickLookController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A70000010000000000000001 /* TorrentShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D80000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A80000010000000000000001 /* TorrentShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D90000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A90000010000000000000001 /* SwiftTorWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA0000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* SwiftTorWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		Q10000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F30000010000000000000001 /* SwiftTorFinderSync-macOS15 */;
+			targetProxy = P10000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		Q20000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F40000010000000000000001 /* SwiftTorFinderSync-macOS26 */;
+			targetProxy = P20000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		Q50000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F50000010000000000000001 /* TorrentQuickLook-macOS15 */;
+			targetProxy = P50000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		Q60000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F60000010000000000000001 /* TorrentQuickLook-macOS26 */;
+			targetProxy = P60000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		Q70000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F70000010000000000000001 /* TorrentShare-macOS15 */;
+			targetProxy = P70000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		Q80000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F80000010000000000000001 /* TorrentShare-macOS26 */;
+			targetProxy = P80000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		Q90000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F90000010000000000000001 /* SwiftTorWidgets-macOS15 */;
+			targetProxy = P90000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		QA0000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA0000010000000000000001 /* SwiftTorWidgets-macOS26 */;
+			targetProxy = PA0000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		H00000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		H00000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		H10000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Resources/SwiftTor.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Resources/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15;
+				PRODUCT_NAME = "SwiftTor-macOS15";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG SWIFTTOR_MACOS15";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		H10000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Resources/SwiftTor.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Resources/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15;
+				PRODUCT_NAME = "SwiftTor-macOS15";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "SWIFTTOR_MACOS15";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		H20000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Resources/SwiftTor.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Resources/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26;
+				PRODUCT_NAME = "SwiftTor-macOS26";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG SWIFTTOR_MACOS26";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		H20000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Resources/SwiftTor.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Resources/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26;
+				PRODUCT_NAME = "SwiftTor-macOS26";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "SWIFTTOR_MACOS26";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		H30000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/FinderSync/SwiftTorFinderSync.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/FinderSync/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15.findersync;
+				PRODUCT_MODULE_NAME = SwiftTorFinderSync;
+				PRODUCT_NAME = "SwiftTorFinderSync-macOS15";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		H30000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/FinderSync/SwiftTorFinderSync.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/FinderSync/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15.findersync;
+				PRODUCT_MODULE_NAME = SwiftTorFinderSync;
+				PRODUCT_NAME = "SwiftTorFinderSync-macOS15";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
+		H40000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/FinderSync/SwiftTorFinderSync.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/FinderSync/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26.findersync;
+				PRODUCT_MODULE_NAME = SwiftTorFinderSync;
+				PRODUCT_NAME = "SwiftTorFinderSync-macOS26";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		H40000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/FinderSync/SwiftTorFinderSync.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/FinderSync/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26.findersync;
+				PRODUCT_MODULE_NAME = SwiftTorFinderSync;
+				PRODUCT_NAME = "SwiftTorFinderSync-macOS26";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
+		H50000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/QuickLookPreview/QuickLookPreview.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/QuickLookPreview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15.quicklookpreview;
+				PRODUCT_MODULE_NAME = TorrentQuickLook;
+				PRODUCT_NAME = "TorrentQuickLook-macOS15";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		H50000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/QuickLookPreview/QuickLookPreview.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/QuickLookPreview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15.quicklookpreview;
+				PRODUCT_MODULE_NAME = TorrentQuickLook;
+				PRODUCT_NAME = "TorrentQuickLook-macOS15";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
+		H60000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/QuickLookPreview/QuickLookPreview.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/QuickLookPreview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26.quicklookpreview;
+				PRODUCT_MODULE_NAME = TorrentQuickLook;
+				PRODUCT_NAME = "TorrentQuickLook-macOS26";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		H60000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/QuickLookPreview/QuickLookPreview.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/QuickLookPreview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26.quicklookpreview;
+				PRODUCT_MODULE_NAME = TorrentQuickLook;
+				PRODUCT_NAME = "TorrentQuickLook-macOS26";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
+		H70000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/ShareExtension/ShareExtension.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/ShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15.shareextension;
+				PRODUCT_MODULE_NAME = TorrentShare;
+				PRODUCT_NAME = "TorrentShare-macOS15";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		H70000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/ShareExtension/ShareExtension.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/ShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15.shareextension;
+				PRODUCT_MODULE_NAME = TorrentShare;
+				PRODUCT_NAME = "TorrentShare-macOS15";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
+		H80000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/ShareExtension/ShareExtension.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/ShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26.shareextension;
+				PRODUCT_MODULE_NAME = TorrentShare;
+				PRODUCT_NAME = "TorrentShare-macOS26";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		H80000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/ShareExtension/ShareExtension.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/ShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26.shareextension;
+				PRODUCT_MODULE_NAME = TorrentShare;
+				PRODUCT_NAME = "TorrentShare-macOS26";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
+		H90000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/SwiftTorWidgets/SwiftTorWidgets.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/SwiftTorWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15.swifttorwidgets;
+				PRODUCT_MODULE_NAME = SwiftTorWidgets;
+				PRODUCT_NAME = "SwiftTorWidgets-macOS15";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		H90000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/SwiftTorWidgets/SwiftTorWidgets.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/SwiftTorWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos15.swifttorwidgets;
+				PRODUCT_MODULE_NAME = SwiftTorWidgets;
+				PRODUCT_NAME = "SwiftTorWidgets-macOS15";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
+		HA0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/SwiftTorWidgets/SwiftTorWidgets.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/SwiftTorWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26.swifttorwidgets;
+				PRODUCT_MODULE_NAME = SwiftTorWidgets;
+				PRODUCT_NAME = "SwiftTorWidgets-macOS26";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		HA0000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/SwiftTorWidgets/SwiftTorWidgets.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Extensions/SwiftTorWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifttor.app.macos26.swifttorwidgets;
+				PRODUCT_MODULE_NAME = SwiftTorWidgets;
+				PRODUCT_NAME = "SwiftTorWidgets-macOS26";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G00000010000000000000001 /* Build configuration list for PBXProject "SwiftTor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H00000010000000000000001 /* Debug */,
+				H00000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G10000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTor-macOS15" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H10000010000000000000001 /* Debug */,
+				H10000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G20000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTor-macOS26" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H20000010000000000000001 /* Debug */,
+				H20000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G30000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTorFinderSync-macOS15" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H30000010000000000000001 /* Debug */,
+				H30000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G40000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTorFinderSync-macOS26" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H40000010000000000000001 /* Debug */,
+				H40000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G50000010000000000000001 /* Build configuration list for PBXNativeTarget "TorrentQuickLook-macOS15" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H50000010000000000000001 /* Debug */,
+				H50000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G60000010000000000000001 /* Build configuration list for PBXNativeTarget "TorrentQuickLook-macOS26" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H60000010000000000000001 /* Debug */,
+				H60000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G70000010000000000000001 /* Build configuration list for PBXNativeTarget "TorrentShare-macOS15" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H70000010000000000000001 /* Debug */,
+				H70000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G80000010000000000000001 /* Build configuration list for PBXNativeTarget "TorrentShare-macOS26" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H80000010000000000000001 /* Debug */,
+				H80000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G90000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTorWidgets-macOS15" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H90000010000000000000001 /* Debug */,
+				H90000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		GA0000010000000000000001 /* Build configuration list for PBXNativeTarget "SwiftTorWidgets-macOS26" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				HA0000010000000000000001 /* Debug */,
+				HA0000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		E00000010000000000000001 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E10000010000000000000001 /* SwiftTorUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftTorUI;
+		};
+		E10000010000000000000002 /* TorrentEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TorrentEngine;
+		};
+		E10000010000000000000003 /* TorrentCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TorrentCore;
+		};
+		E20000010000000000000001 /* SwiftTorUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftTorUI;
+		};
+		E20000010000000000000002 /* TorrentEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TorrentEngine;
+		};
+		E20000010000000000000003 /* TorrentCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TorrentCore;
+		};
+		E50000010000000000000001 /* TorrentCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TorrentCore;
+		};
+		E60000010000000000000001 /* TorrentCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TorrentCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F00000010000000000000000 /* Project object */;
+}

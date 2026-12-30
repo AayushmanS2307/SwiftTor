@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font-family: -apple-system, sans-serif; width: 270px; padding: 12px; }
+    input[type="number"], input[type="password"], input[type="text"], button {
+      width: 100%; box-sizing: border-box; margin-top: 6px; padding: 6px 8px;
+    }
+    label.tls { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <strong>SwiftTor Bridge</strong>
+  <input id="port" type="number" placeholder="REST API port (8089)" />
+  <input id="token" type="password" placeholder="Bearer token (optional)" />
+  <label class="tls"><input id="useTLS" type="checkbox" /> Use HTTPS / TLS</label>
+  <input id="magnet" type="text" placeholder="Paste magnet:? link..." />
+  <button id="send">Send to SwiftTor</button>
+  <div id="status" style="margin-top:6px;font-size:12px;"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
