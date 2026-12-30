@@ -22,6 +22,33 @@ Native Apple Silicon BitTorrent client written in pure Swift 6 with both a **Swi
 - macOS 15+ (Apple Silicon recommended; macOS 26+ for Liquid Glass enhancements)
 - Swift 6.0+ / Xcode Command Line Tools (Xcode required for the SwiftUI `.xcodeproj` app shells and embedded `.appex` extensions)
 
+## Install via Homebrew
+
+Install prebuilt Apple Silicon (`arm64`, macOS 15+) releases from [`AayushmanS2307/homebrew-tap`](https://github.com/AayushmanS2307/homebrew-tap):
+
+```bash
+brew tap AayushmanS2307/tap
+
+# On Homebrew 7+, trust the third-party tap before installing:
+brew trust aayushmans2307/tap
+
+# SwiftUI app (auto-selects macOS 15 build on Sequoia, macOS 26 Liquid Glass build on Tahoe+)
+brew install --cask swifttor
+
+# Pure AppKit app (single macOS 15+ binary, zero SwiftUI/Charts linkage, no Liquid Glass)
+brew install --cask swifttor-appkit
+
+# Headless CLI / daemon
+brew install swifttor-cli
+```
+
+**Caveats:**
+- `swifttor` and `swifttor-appkit` both install `/Applications/SwiftTor.app` and conflict with each other.
+- Release binaries are currently ad-hoc signed (not Apple Developer ID notarized). If macOS Gatekeeper warns on first launch, run `xattr -cr /Applications/SwiftTor.app`.
+- Embedded `.appex` extensions (Finder Sync, Quick Look, Share, Widgets) require a signed build with your own Apple Developer Team ID to activate system-wide.
+- For `swifttor-cli`, pass your REST API Bearer token via `SWIFTTOR_REST_TOKEN` rather than CLI args (and prefer TLS `.p12` or Tailscale when exposing `0.0.0.0`).
+- Optional tools: install `sevenzip` / `unrar` for `.7z`/`.rar` extraction or `tor` / `i2pd` for `.onion`/`.i2p` proxy routing.
+
 ## Build & Test
 
 ### Run Unit & Integration Tests
